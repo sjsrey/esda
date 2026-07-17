@@ -31,6 +31,7 @@ references
 :maxdepth: 1
 
 API reference <api>
+Feature of the Week <feature-of-week>
 ```
 
 ```{toctree}
