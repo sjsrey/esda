@@ -153,6 +153,21 @@ autodoc_typehints = "none"
 myst_heading_anchors = 4  # Generates anchors for H1, H2, H3, and H4  headers
 
 
+def _generate_feature_of_week(app):
+    import importlib.util
+    from pathlib import Path
+
+    script = Path(__file__).parent.parent.parent / "tools" / "feature_of_week.py"
+    spec = importlib.util.spec_from_file_location("feature_of_week", script)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    mod.generate()
+
+
+def setup(app):
+    app.connect("builder-inited", _generate_feature_of_week)
+
+
 def linkcode_resolve(domain, info):
     def find_source():
         # try to find the file and line number, based on code from numpy
