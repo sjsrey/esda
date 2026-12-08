@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<title>README.html</title>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+
+</head>
+
+<body>
+
+<h1 id="esda">esda</h1>
+<p><img src="https://img.shields.io/github/v/release/pysal/esda?include_prereleases&amp;sort=semver" alt="tag" /> <a href="https://github.com/pysal/esda/actions/workflows/testing.yml"><img src="https://github.com/pysal/esda/actions/workflows/testing.yml/badge.svg" alt="Continuous Integration" /></a> <a href="https://codecov.io/gh/pysal/esda"><img src="https://codecov.io/gh/pysal/esda/branch/main/graph/badge.svg" alt="codecov" /></a> <a href="https://zenodo.org/badge/latestdoi/81873636"><img src="https://zenodo.org/badge/81873636.svg" alt="DOI" /></a></p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>esda</strong> is a library for exploratory spatial data analysis (ESDA). It is part of the PySAL (Python Spatial Analysis Library) ecosystem and provides methods for measuring, testing, and visualizing spatial autocorrelation and spatial association patterns in geospatial data.</p>
+<p>Built on top of NumPy, SciPy, GeoPandas, and libpysal, esda offers a comprehensive collection of global and local statistics for understanding spatial structure in areal and point-referenced data.</p>
+<h3 id="what-can-esda-do">What can esda do?</h3>
+<p>esda aims to provide a broad collection of methods for exploratory analysis of spatial data, enabling researchers and practitioners to identify spatial structure before proceeding to formal modeling.</p>
+<p>Some of the functionality that esda offers:</p>
+<ul>
+<li>Compute global spatial autocorrelation statistics such as Moran’s I, Geary’s C, and Getis-Ord G.</li>
+<li>Compute local indicators of spatial association (LISA), including Local Moran, Local Geary, and Local Getis-Ord statistics.</li>
+<li>Analyze binary and categorical spatial patterns using join-count statistics.</li>
+<li>Explore multivariate spatial association with bivariate and multivariate Moran statistics.</li>
+<li>Measure spatial clustering, hot spots, and cold spots.</li>
+<li>Quantify shape regularity and geometric characteristics of spatial features.</li>
+<li>Support permutation-based inference for statistical significance testing.</li>
+<li>Integrate seamlessly with GeoPandas, libpysal, and the broader PySAL ecosystem.</li>
+</ul>
+<p>See the <a href="http://pysal.org/esda/stable/user-guide/index.html">User Guide</a> for more details.</p>
+<h2 id="installation">Installation</h2>
+<p>Install the latest release from PyPI:</p>
+<pre><code>pip install esda</code></pre>
+<p>Or install using conda-forge:</p>
+<pre><code>conda install -c conda-forge esda</code></pre>
+<h2 id="relationship-to-pysal">Relationship to PySAL</h2>
+<p>esda is one of the core packages in the PySAL ecosystem and works closely with:</p>
+<ul>
+<li>libpysal – spatial weights and data structures</li>
+<li>spreg – spatial econometric models</li>
+<li>segregation – segregation metrics</li>
+<li>pointpats – point pattern analysis</li>
+<li>giddy – spatial dynamics and mobility analysis</li>
+</ul>
+<p>Learn more about the PySAL ecosystem at:</p>
+<p><a href="https://pysal.org" class="uri">https://pysal.org</a></p>
+<h2 id="contributing">Contributing</h2>
+<p>PySAL-esda is under active development and contributors are welcome.</p>
+<p>Repository:</p>
+<p><a href="https://github.com/pysal/esda" class="uri">https://github.com/pysal/esda</a></p>
+<p>If you have any suggestion, feature request, or bug report, please open a new <a href="https://github.com/pysal/esda/issues">issue</a> on GitHub. To submit patches, please follow the PySAL development <a href="https://github.com/pysal/pysal/wiki">guidelines</a> and open a <a href="https://github.com/pysal/esda">pull request</a>. Once your changes get merged, you’ll automatically be added to the <a href="https://github.com/pysal/esda/graphs/contributors">Contributors List</a>.</p>
+<h2 id="support">Support</h2>
+<p>If you are having issues, please talk to us in the <a href="https://discord.gg/Re46DjyB9U"><code>esda</code> Discord channel</a>.</p>
+<h2 id="citation">Citation</h2>
+<p>If you use esda in research, please cite PySAL and the relevant methodological references associated with the statistics you employ:</p>
+<pre><code>@software{esda_2026,
+  author       = {Sergio Rey and
+                  Levi John Wolf and
+                  James Gaboardi and
+                  Dani Arribas-Bel and
+                  Lee Hachadoorian and
+                  Martin Fleischmann and
+                  Wei Kang and
+                  eli knaap and
+                  mhwang4 and
+                  Jay Laura and
+                  Philip Stephens and
+                  Charles Schmidt and
+                  Stefanie Lumnitz and
+                  David C. Folch and
+                  Juan C Duque and
+                  Luc Anselin and
+                  Nicholas Malizia and
+                  Filipe and
+                  Thomas Louf and
+                  Germano Barcelos and
+                  Josiah Parry and
+                  Michael Rariden and
+                  matthewborish and
+                  Jeff Sauer and
+                  JasonSteelmanCoder and
+                  Leo Morales and
+                  mlyons-tcc and
+                  Mridul Seth and
+                  Nathaniel M. Beaver},
+  title        = {pysal/esda: v2.9.0},
+  month        = mar,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v2.9.0},
+  doi          = {10.5281/zenodo.19140557},
+  url          = {https://doi.org/10.5281/zenodo.19140557},
+  swhid        = {swh:1:dir:52277964ad409a3710c0b71c80b787105b7f4028
+                   ;origin=https://doi.org/10.5281/zenodo.1403275;vis
+                   it=swh:1:snp:102da65f4352acd135660b6bc187cae834329
+                   806;anchor=swh:1:rel:fb141a13a877f6c7cf991226c123f
+                   1569edce2f1;path=pysal-esda-e0975f5
+                  },
+}</code></pre>
+<h2 id="license">License</h2>
+<p>The project is licensed under the <a href="https://github.com/pysal/esda/blob/main/LICENSE.txt">BSD 3-Clause license</a>.</p>
+<h2 id="funding">Funding</h2>
+<p>National Science Foundation Award #1421935: <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1421935">New Approaches to Spatial Distribution Dynamics</a></p>
+
+</body>
+</html>
